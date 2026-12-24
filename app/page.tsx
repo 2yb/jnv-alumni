@@ -57,7 +57,7 @@ export default function Page() {
     const data = Object.fromEntries(new FormData(e.currentTarget)) as Record<string, string>;
     const year = Number(data.year);
     if (!data.name.trim()) return setError('Write your name.');
-    if (!(year >= 1992 && year <= YEAR)) return setError(`Write a pass-out year from 1992 to ${YEAR}.`);
+    if (!(year >= 1982 && year <= YEAR)) return setError(`Write a pass-out year from 1982 to ${YEAR}.`);
     if (!/^[6-9]\d{9}$/.test(data.mobile)) return setError('Write your 10-digit mobile number, without +91.');
     setError('');
     const entry = { ...data, id: `${Date.now()}-${Math.random().toString(36).slice(2)}` } as Entry;

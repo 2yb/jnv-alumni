@@ -23,7 +23,7 @@ function doPost(e) {
 
   const year = Number(d.year);
   if (!clean(d.name) || !/^[6-9]\d{9}$/.test(d.mobile) ||
-      !(year >= 1992 && year <= new Date().getFullYear())) {
+      !(year >= 1982 && year <= new Date().getFullYear())) {
     return reply('rejected');
   }
 
